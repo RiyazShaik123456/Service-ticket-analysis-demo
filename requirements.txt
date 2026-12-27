@@ -1,0 +1,6 @@
+spacy
+xgboost
+scikit-learn
+torch
+transformers
+pytest
