@@ -1,6 +1,4 @@
+fastapi
 spacy
-xgboost
+xgboost-cpu
 scikit-learn
-torch
-transformers
-pytest
